@@ -1,4 +1,4 @@
-import { useProductPanel } from "@/contexts/ProductPanelContext";
+import { Link } from "react-router-dom";
 import { Product } from "@/contexts/CartContext";
 import { cn } from "@/lib/utils";
 
@@ -8,17 +8,15 @@ interface ProductCardProps {
 }
 
 export function ProductCard({ product, className }: ProductCardProps) {
-  const { openPanel } = useProductPanel();
-
   return (
-    <button
-      onClick={() => openPanel(product)}
+    <Link
+      to={`/${product.category}/${product.id}`}
       className={cn(
-        "group text-left w-full",
+        "group text-left w-full block",
         className
       )}
     >
-      <div className="relative overflow-hidden rounded mb-4 bg-linen aspect-[4/5]">
+      <div className="relative overflow-hidden rounded-lg mb-4 bg-linen aspect-[4/5]">
         <img
           src={product.images[0]}
           alt={product.name}
@@ -32,8 +30,8 @@ export function ProductCard({ product, className }: ProductCardProps) {
         </div>
       </div>
       <p className="text-sm text-muted-foreground mb-1">{product.tagline}</p>
-      <h3 className="font-serif text-xl font-medium mb-1">{product.name}</h3>
+      <h3 className="font-serif text-xl font-medium mb-1 group-hover:text-accent transition-colors">{product.name}</h3>
       <p className="text-sm">From £{product.sizes[0]?.price.toLocaleString() || product.price.toLocaleString()}</p>
-    </button>
+    </Link>
   );
 }

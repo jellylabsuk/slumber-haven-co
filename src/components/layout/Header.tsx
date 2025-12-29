@@ -1,18 +1,22 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Menu, X, ShoppingBag } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { useCart } from "@/contexts/CartContext";
+import { Menu, X } from "lucide-react";
+import { CartDropdown } from "@/components/cart/CartDropdown";
 import { cn } from "@/lib/utils";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const { itemCount, openCart } = useCart();
+
+  const navLinks = [
+    { to: "/beds", label: "Beds" },
+    { to: "/mattresses", label: "Mattresses" },
+    { to: "/headboards", label: "Headboards" },
+  ];
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      {/* Reassurance strip - only visible after scroll */}
-      <div className="reassurance-bar hidden">
+      {/* Reassurance strip */}
+      <div className="bg-accent/10 hidden md:block">
         <div className="container-wide py-2">
           <div className="flex items-center justify-center gap-8 text-xs tracking-wide text-muted-foreground">
             <span>60-Night Trial</span>
@@ -25,7 +29,7 @@ export function Header() {
       </div>
 
       {/* Main header */}
-      <div className="bg-background/80 backdrop-blur-md border-b border-border/50">
+      <div className="bg-background/95 backdrop-blur-md border-b border-border/50">
         <div className="container-wide">
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Mobile menu */}
@@ -46,41 +50,19 @@ export function Header() {
 
             {/* Desktop nav */}
             <nav className="hidden md:flex items-center gap-10">
-              <a
-                href="#deep-sleep"
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-300"
-              >
-                For Deep Sleep
-              </a>
-              <a
-                href="#elegant-bedrooms"
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-300"
-              >
-                Elegant Bedrooms
-              </a>
-              <a
-                href="#headboards"
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-300"
-              >
-                Headboards
-              </a>
+              {navLinks.map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-300"
+                >
+                  {link.label}
+                </Link>
+              ))}
             </nav>
 
-            {/* Cart */}
-            <Button
-              variant="ghost"
-              size="icon"
-              className="relative"
-              onClick={openCart}
-              aria-label="Open cart"
-            >
-              <ShoppingBag className="h-5 w-5" />
-              {itemCount > 0 && (
-                <span className="absolute -top-1 -right-1 h-5 w-5 rounded-full bg-accent text-accent-foreground text-xs flex items-center justify-center font-medium">
-                  {itemCount}
-                </span>
-              )}
-            </Button>
+            {/* Cart Dropdown */}
+            <CartDropdown />
           </div>
         </div>
       </div>
@@ -94,20 +76,15 @@ export function Header() {
       >
         <nav className="container-wide py-12">
           <ul className="space-y-6">
-            {[
-              { href: "#deep-sleep", label: "For Deep Sleep" },
-              { href: "#elegant-bedrooms", label: "Elegant Bedrooms" },
-              { href: "#headboards", label: "Headboards" },
-              { href: "#about", label: "Our Story" },
-            ].map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
+            {navLinks.map((link) => (
+              <li key={link.to}>
+                <Link
+                  to={link.to}
                   className="block text-2xl font-serif font-medium"
                   onClick={() => setMenuOpen(false)}
                 >
                   {link.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
