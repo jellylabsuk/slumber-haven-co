@@ -2,130 +2,140 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Premium Beds E-Commerce Design System
+/* Premium Sleep Brand - "Designed for Deep Rest"
+   Calm, confident, warm, aspirational
    All colors MUST be HSL.
 */
 
 @layer base {
   :root {
-    /* Warm cream/ivory base */
-    --background: 40 33% 98%;
-    --foreground: 220 20% 15%;
+    /* Warm linen/cream base - intimate, soft luxury */
+    --background: 35 30% 97%;
+    --foreground: 25 15% 18%;
 
-    /* Cards with subtle warmth */
-    --card: 40 25% 99%;
-    --card-foreground: 220 20% 15%;
+    /* Slightly warmer cards */
+    --card: 38 35% 99%;
+    --card-foreground: 25 15% 18%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 20% 15%;
+    --popover: 35 40% 99%;
+    --popover-foreground: 25 15% 18%;
 
-    /* Deep navy primary - premium feel */
-    --primary: 220 45% 20%;
-    --primary-foreground: 40 33% 98%;
+    /* Deep charcoal primary - confident, grounded */
+    --primary: 25 12% 22%;
+    --primary-foreground: 35 30% 97%;
 
-    /* Warm taupe secondary */
-    --secondary: 30 15% 92%;
-    --secondary-foreground: 220 20% 15%;
+    /* Warm linen secondary */
+    --secondary: 32 25% 93%;
+    --secondary-foreground: 25 15% 18%;
 
-    /* Muted tones */
-    --muted: 30 10% 94%;
-    --muted-foreground: 220 10% 45%;
+    /* Soft muted tones */
+    --muted: 30 18% 92%;
+    --muted-foreground: 25 10% 50%;
 
-    /* Forest green accent - natural, luxury */
-    --accent: 160 35% 35%;
-    --accent-foreground: 40 33% 98%;
+    /* Forest green accent - natural, calming luxury */
+    --accent: 155 30% 32%;
+    --accent-foreground: 35 30% 97%;
 
-    --destructive: 0 72% 51%;
+    --destructive: 0 65% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 30 15% 88%;
-    --input: 30 15% 88%;
-    --ring: 220 45% 20%;
+    --border: 32 20% 88%;
+    --input: 32 20% 88%;
+    --ring: 25 12% 22%;
 
-    --radius: 0.375rem;
+    --radius: 0.25rem;
 
-    /* Premium gold for highlights */
-    --gold: 42 80% 55%;
-    --gold-foreground: 220 20% 15%;
+    /* Extended palette */
+    --clay: 18 35% 55%;
+    --clay-foreground: 35 30% 97%;
 
-    /* Trust/success green */
-    --success: 160 60% 40%;
-    --success-foreground: 0 0% 100%;
+    --linen: 38 45% 95%;
+    --linen-foreground: 25 15% 18%;
 
-    /* Sale/promo red */
-    --sale: 0 72% 51%;
-    --sale-foreground: 0 0% 100%;
+    --charcoal: 25 12% 22%;
+    --charcoal-foreground: 35 30% 97%;
 
-    /* Cream highlight for sections */
-    --cream: 40 40% 96%;
-    --cream-foreground: 220 20% 15%;
+    /* Subtle earth tones */
+    --earth: 28 20% 45%;
+    --earth-foreground: 35 30% 97%;
+
+    /* Trust/calm green */
+    --calm: 155 25% 45%;
+    --calm-foreground: 0 0% 100%;
 
     /* Sidebar */
-    --sidebar-background: 40 25% 97%;
-    --sidebar-foreground: 220 20% 15%;
-    --sidebar-primary: 220 45% 20%;
-    --sidebar-primary-foreground: 40 33% 98%;
-    --sidebar-accent: 30 15% 92%;
-    --sidebar-accent-foreground: 220 20% 15%;
-    --sidebar-border: 30 15% 88%;
-    --sidebar-ring: 220 45% 20%;
+    --sidebar-background: 35 30% 97%;
+    --sidebar-foreground: 25 15% 18%;
+    --sidebar-primary: 25 12% 22%;
+    --sidebar-primary-foreground: 35 30% 97%;
+    --sidebar-accent: 32 25% 93%;
+    --sidebar-accent-foreground: 25 15% 18%;
+    --sidebar-border: 32 20% 88%;
+    --sidebar-ring: 25 12% 22%;
   }
 
   .dark {
-    --background: 220 25% 8%;
-    --foreground: 40 20% 95%;
+    --background: 25 15% 8%;
+    --foreground: 35 20% 92%;
 
-    --card: 220 25% 10%;
-    --card-foreground: 40 20% 95%;
+    --card: 25 15% 10%;
+    --card-foreground: 35 20% 92%;
 
-    --popover: 220 25% 10%;
-    --popover-foreground: 40 20% 95%;
+    --popover: 25 15% 10%;
+    --popover-foreground: 35 20% 92%;
 
-    --primary: 40 30% 90%;
-    --primary-foreground: 220 25% 8%;
+    --primary: 35 25% 88%;
+    --primary-foreground: 25 15% 8%;
 
-    --secondary: 220 20% 18%;
-    --secondary-foreground: 40 20% 95%;
+    --secondary: 25 12% 16%;
+    --secondary-foreground: 35 20% 92%;
 
-    --muted: 220 20% 18%;
-    --muted-foreground: 220 10% 60%;
+    --muted: 25 12% 16%;
+    --muted-foreground: 35 12% 55%;
 
-    --accent: 160 35% 45%;
-    --accent-foreground: 220 25% 8%;
+    --accent: 155 30% 40%;
+    --accent-foreground: 25 15% 8%;
 
-    --destructive: 0 62% 40%;
+    --destructive: 0 55% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 20% 18%;
-    --input: 220 20% 18%;
-    --ring: 40 30% 90%;
+    --border: 25 12% 18%;
+    --input: 25 12% 18%;
+    --ring: 35 25% 88%;
 
-    --gold: 42 70% 50%;
-    --gold-foreground: 220 25% 8%;
+    --clay: 18 30% 50%;
+    --clay-foreground: 25 15% 8%;
 
-    --success: 160 50% 45%;
-    --success-foreground: 0 0% 100%;
+    --linen: 25 12% 14%;
+    --linen-foreground: 35 20% 92%;
 
-    --sale: 0 65% 50%;
-    --sale-foreground: 0 0% 100%;
+    --charcoal: 35 20% 85%;
+    --charcoal-foreground: 25 15% 8%;
 
-    --cream: 220 20% 12%;
-    --cream-foreground: 40 20% 95%;
+    --earth: 28 18% 55%;
+    --earth-foreground: 25 15% 8%;
 
-    --sidebar-background: 220 25% 10%;
-    --sidebar-foreground: 40 20% 95%;
-    --sidebar-primary: 40 30% 90%;
-    --sidebar-primary-foreground: 220 25% 8%;
-    --sidebar-accent: 220 20% 18%;
-    --sidebar-accent-foreground: 40 20% 95%;
-    --sidebar-border: 220 20% 18%;
-    --sidebar-ring: 40 30% 90%;
+    --calm: 155 25% 50%;
+    --calm-foreground: 25 15% 8%;
+
+    --sidebar-background: 25 15% 10%;
+    --sidebar-foreground: 35 20% 92%;
+    --sidebar-primary: 35 25% 88%;
+    --sidebar-primary-foreground: 25 15% 8%;
+    --sidebar-accent: 25 12% 16%;
+    --sidebar-accent-foreground: 35 20% 92%;
+    --sidebar-border: 25 12% 18%;
+    --sidebar-ring: 35 25% 88%;
   }
 }
 
 @layer base {
   * {
     @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
   }
 
   body {
@@ -136,62 +146,194 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif tracking-tight;
   }
+
+  /* Smooth scroll anchor offset */
+  [id] {
+    scroll-margin-top: 80px;
+  }
 }
 
 @layer components {
+  /* Layout utilities */
   .container-wide {
-    @apply max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8;
+    @apply max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12;
   }
 
   .container-narrow {
-    @apply max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8;
+    @apply max-w-[1000px] mx-auto px-5 sm:px-8 lg:px-12;
   }
 
   .section-padding {
-    @apply py-16 md:py-24;
+    @apply py-20 md:py-32 lg:py-40;
   }
 
+  .section-padding-sm {
+    @apply py-12 md:py-20;
+  }
+
+  /* Premium visual effects */
   .premium-shadow {
-    box-shadow: 0 4px 20px -2px hsl(220 20% 15% / 0.08),
-                0 2px 8px -2px hsl(220 20% 15% / 0.04);
+    box-shadow: 0 2px 16px -2px hsl(25 15% 18% / 0.06),
+                0 1px 4px -1px hsl(25 15% 18% / 0.03);
   }
 
   .premium-shadow-lg {
-    box-shadow: 0 8px 40px -4px hsl(220 20% 15% / 0.12),
-                0 4px 16px -4px hsl(220 20% 15% / 0.06);
+    box-shadow: 0 8px 40px -8px hsl(25 15% 18% / 0.1),
+                0 4px 16px -4px hsl(25 15% 18% / 0.05);
   }
 
+  .premium-shadow-xl {
+    box-shadow: 0 16px 64px -12px hsl(25 15% 18% / 0.15),
+                0 8px 24px -8px hsl(25 15% 18% / 0.08);
+  }
+
+  /* Linen texture overlay */
+  .linen-texture {
+    position: relative;
+  }
+
+  .linen-texture::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.015;
+    pointer-events: none;
+  }
+
+  /* Hover effects */
   .hover-lift {
-    @apply transition-all duration-300 ease-out;
+    @apply transition-all duration-500 ease-out;
   }
 
   .hover-lift:hover {
-    @apply -translate-y-1;
-    box-shadow: 0 12px 48px -8px hsl(220 20% 15% / 0.15),
-                0 6px 20px -6px hsl(220 20% 15% / 0.08);
+    @apply -translate-y-0.5;
+    box-shadow: 0 12px 48px -12px hsl(25 15% 18% / 0.12),
+                0 6px 20px -8px hsl(25 15% 18% / 0.06);
   }
 
+  .hover-glow {
+    @apply transition-all duration-500 ease-out;
+  }
+
+  .hover-glow:hover {
+    box-shadow: 0 0 40px -8px hsl(var(--accent) / 0.25);
+  }
+
+  /* Text utilities */
   .text-balance {
     text-wrap: balance;
   }
 
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Gradient text */
   .gradient-text {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+    background-image: linear-gradient(135deg, hsl(var(--foreground)) 0%, hsl(var(--earth)) 100%);
+  }
+
+  /* Premium button styles */
+  .btn-premium {
+    @apply relative overflow-hidden transition-all duration-500 ease-out;
+  }
+
+  .btn-premium::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent;
+    transform: translateX(-100%);
+    transition: transform 0.6s ease-out;
+  }
+
+  .btn-premium:hover::before {
+    transform: translateX(100%);
+  }
+
+  /* Image reveal effect */
+  .image-reveal {
+    @apply overflow-hidden;
+  }
+
+  .image-reveal img {
+    @apply transition-transform duration-700 ease-out scale-105;
+  }
+
+  .image-reveal:hover img {
+    @apply scale-100;
+  }
+
+  /* Fade mask for sections */
+  .fade-mask-bottom {
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  }
+
+  /* Reassurance bar styling */
+  .reassurance-bar {
+    @apply bg-linen border-b border-border/50;
   }
 }
 
 @layer utilities {
-  .animate-fade-in {
-    animation: fadeIn 0.5s ease-out forwards;
+  /* Smooth reveal animations */
+  .animate-fade-up {
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
-  .animate-slide-up {
-    animation: slideUp 0.6s ease-out forwards;
+  .animate-fade-up-delay-1 {
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-up-delay-2 {
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-up-delay-3 {
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.45s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
   }
 
   .animate-scale-in {
-    animation: scaleIn 0.4s ease-out forwards;
+    animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-slide-in-left {
+    animation: slideInLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-gentle-float {
+    animation: gentleFloat 6s ease-in-out infinite;
+  }
+
+  .animate-slow-zoom {
+    animation: slowZoom 20s ease-in-out infinite alternate;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   @keyframes fadeIn {
@@ -200,6 +342,17 @@
     }
     to {
       opacity: 1;
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
     }
   }
 
@@ -214,14 +367,43 @@
     }
   }
 
-  @keyframes scaleIn {
+  @keyframes slideInRight {
     from {
       opacity: 0;
-      transform: scale(0.95);
+      transform: translateX(30px);
     }
     to {
       opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes gentleFloat {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes slowZoom {
+    from {
       transform: scale(1);
+    }
+    to {
+      transform: scale(1.08);
     }
   }
 }
